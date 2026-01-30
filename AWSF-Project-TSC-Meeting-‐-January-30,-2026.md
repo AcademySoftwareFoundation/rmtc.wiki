@@ -1,5 +1,3 @@
-# AWSF Project TSC Meeting - January 30, 2026
-
 ## Voting member attendance
 
 * [X] John McCarten - Chairperson, WetaFX
