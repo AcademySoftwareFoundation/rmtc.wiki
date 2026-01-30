@@ -1,4 +1,4 @@
-# AWSF Project TSC Meeting ‐ January 30, 2026
+# AWSF RMTC TSC Meeting ‐ January 30, 2026
 
 ## Voting member attendance
 
