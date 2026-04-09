@@ -7,4 +7,4 @@ Welcome to the Rongotai Model Train Club wiki!
 * [February 13, 2026](TSC‐13FEB2026)
 * [February 27, 2026](TSC‐27FEB2026)
 * [March 13, 2026](TSC‐13MAR2026)
-* [March 27, 2026(TSC-27MAR2026)
+* [March 27, 2026](TSC-27MAR2026)
