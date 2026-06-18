@@ -3,6 +3,7 @@ Welcome to the Rongotai Model Train Club wiki!
 # TSC Meeting Minutes
 
 ## 2026
+* [June 6, 2026](TSC_06JUN2026)
 * [May 22, 2026](TSC_22MAY2026)
 * [May 8, 2026](TSC_08MAY2026)
 * [April 24, 2026](TSC‐24APR2026)
