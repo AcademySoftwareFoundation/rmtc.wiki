@@ -1,9 +1,9 @@
 # Voting member attendance
-- [ ] John McCarten, Wētā FX
+- [X] John McCarten, Wētā FX
 - [ ] Kimball Thurston, Wētā FX
 - [ ] Troy Tobin, RSP
-- [ ] Juan Buhler, Imageworks
-- [ ] Jonathan Swartz, NVIDI
+- [X] Juan Buhler, Imageworks
+- [X] Jonathan Swartz, NVIDI
 
 # Agenda
 * Discuss PR update
@@ -12,15 +12,15 @@
 * [@Vincent](https://academysoftwarefdn.slack.com/team/U0BGWU65FQR) incoming changes to make show use case approvals more explicit
 
 # Actions
-John: Merge the current PR into main.
-John: Continue chasing John Murtick at the LF to get legal guidance regarding the amount of human transformation required for purely generated files.
-John: Reach out to Kimball to let him know JT will be contacting him.
-JT: Reach out to Kimball regarding scale.
-JT: Share the Scale Conference link in the Slack channel.
-Juan: Continue to follow up with the contact at Order Desk.
-Juan: Try to get in touch with the group at Sony doing AI provenance work to see if they can adopt or unify with the current standard.
-Sam: Post the link to the Damakus webpage in the meeting channel.
-Sam: Arrange a follow-up meeting with Michele Scaletti to discuss Damakus and RMTC integration.
+- John: Merge the current PR into main.
+- John: Continue chasing John Murtick at the LF to get legal guidance regarding the amount of human transformation required for purely generated files.
+- John: Reach out to Kimball to let him know JT will be contacting him.
+- JT: Reach out to Kimball regarding scale.
+- JT: Share the Scale Conference link in the Slack channel.
+- Juan: Continue to follow up with the contact at Order Desk.
+- Juan: Try to get in touch with the group at Sony doing AI provenance work to see if they can adopt or unify with the current standard.
+- Sam: Post the link to the Damakus webpage in the meeting channel.
+- Sam: Arrange a follow-up meeting with Michele Scaletti to discuss Damicus and RMTC integration.
 
 # Notes
 
