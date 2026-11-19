@@ -13,14 +13,10 @@
 
 # Actions
 - John: Merge the current PR into main.
-- John: Continue chasing John Murtick at the LF to get legal guidance regarding the amount of human transformation required for purely generated files.
-- John: Reach out to Kimball to let him know JT will be contacting him.
-- JT: Reach out to Kimball regarding scale.
-- JT: Share the Scale Conference link in the Slack channel.
-- Juan: Continue to follow up with the contact at Order Desk.
-- Juan: Try to get in touch with the group at Sony doing AI provenance work to see if they can adopt or unify with the current standard.
-- Sam: Post the link to the Damakus webpage in the meeting channel.
-- Sam: Arrange a follow-up meeting with Michele Scaletti to discuss Damicus and RMTC integration.
+- John: Continue chasing John at the LF to get legal guidance regarding the amount of human transformation required for purely generated files
+- Juan: Continue to follow up with the contact at Autodesk
+- Juan: Try to get in touch with the group at Sony doing AI provenance work to see if they can adopt or unify with the current standard
+- Sam: Arrange a follow-up meeting with Michele Scaletti to discuss Damicus and RMTC integration
 
 # Notes
 
@@ -31,5 +27,3 @@ The team reviewed action items from the previous meeting, with John reporting th
 ## Damicus Framework Integration Discussion
 
 Sam presented the Damicus framework, a classification system developed to help studios and vendors define policies for AI model usage across five dimensions: data, model, infrastructure, code, and use cases. The framework uses a color-coded system to visually indicate risk levels and includes predefined classifications for common policies. John expressed interest in integrating Damicus with RMTC's existing license and rights system, suggesting that RMTC could use Damicus classifications to enforce model access controls and add watermarked metadata to outputs. Vincent demonstrated a new web-based REST API interface for RMTC that allows browsing and querying of models, datasets, and rights, which represents a move from the previous PyQt production-style UI to something more suitable for legal teams and external production use.
-
-John: Check in with MovieLabs to see the status of proposing RMTC as the implementation of their standards.
