@@ -25,9 +25,11 @@
 # Notes
 
 ## Project Progress and Action Items
+
 The team reviewed action items from the previous meeting, with John reporting that he had addressed Juan's comments and pushed a new version of the PR. Juan mentioned potential collaboration with a Sony group working on AI provenance, while John noted ongoing efforts to obtain legal guidance regarding pure generated files from LF. The team confirmed the John Hopkins workshop will take place March 1-4, though Linda's specific updates about Ubuntu 20 dependency installation were not provided as she was not present on the call. Several follow-up actions remain pending, including reaching out to Kimball and continuing discussions with the LF regarding legal guidance.
 
-## Damakus Framework Integration Discussion
-Sam presented the Damakus framework, a classification system developed to help studios and vendors define policies for AI model usage across five dimensions: data, model, infrastructure, code, and use cases. The framework uses a color-coded system to visually indicate risk levels and includes predefined classifications for common policies. John expressed interest in integrating Damakus with RMTC's existing license and rights system, suggesting that RMTC could use Damakus classifications to enforce model access controls and add watermarked metadata to outputs. Vincent demonstrated a new web-based REST API interface for RMTC that allows browsing and querying of models, datasets, and rights, which represents a move from the previous PyQt production-style UI to something more suitable for legal teams and external production use.
+## Damicus Framework Integration Discussion
+
+Sam presented the Damicus framework, a classification system developed to help studios and vendors define policies for AI model usage across five dimensions: data, model, infrastructure, code, and use cases. The framework uses a color-coded system to visually indicate risk levels and includes predefined classifications for common policies. John expressed interest in integrating Damicus with RMTC's existing license and rights system, suggesting that RMTC could use Damicus classifications to enforce model access controls and add watermarked metadata to outputs. Vincent demonstrated a new web-based REST API interface for RMTC that allows browsing and querying of models, datasets, and rights, which represents a move from the previous PyQt production-style UI to something more suitable for legal teams and external production use.
 
 John: Check in with MovieLabs to see the status of proposing RMTC as the implementation of their standards.
